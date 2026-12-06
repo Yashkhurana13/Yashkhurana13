@@ -12,7 +12,7 @@ I build LLM agents and the full-stack apps around them, and I ship them to real 
 |---|---|---|
 | [Blink](https://github.com/yashkhurana13/blink) · [**live demo**](https://blink.yashkhurana.dev) | One sentence to a working web app in about 5 seconds. Streams code live, runs it in a locked-down sandbox, remix in plain English. 222 tests. | TypeScript, Node, SSE, CSP sandboxing |
 | [Shared Expenses](https://github.com/yashkhurana13/SplitWise) | Imports messy bank CSVs into a shared ledger, flags 13 kinds of anomaly and asks for approval instead of guessing. | React, Express, PostgreSQL, Prisma |
-| [Royal Barber](https://github.com/yashkhurana13/royal-barber) | Salon booking with time slots, OTP login, Razorpay payments and refunds, and an AI support assistant. | Django, MySQL, Razorpay, Gemini |
+| [Royal Barber](https://github.com/yashkhurana13/royal-barber) · [**live demo**](https://royalbarber.yashkhurana.dev) | Salon booking with 10-minute slot holds, OTP login, server-verified Razorpay payments and refunds, and an AI assistant. 441 tests. | Django, Razorpay, Gemini |
 
 **Tools I use daily:** Python · TypeScript · Node.js · React / Next.js · Django · PostgreSQL · LLM agents & MCP · Docker · AWS
 
