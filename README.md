@@ -10,10 +10,9 @@ I build LLM agents and the full-stack apps around them, and I ship them to real 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Blink](https://github.com/yashkhurana13/blink) · [**live demo**](https://blink.yashkhurana.dev) | One sentence to a working web app in about 5 seconds. Streams code live, runs it in a locked-down sandbox, remix in plain English. 222 tests. | TypeScript, Node, SSE, CSP sandboxing |
-| [Shared Expenses](https://github.com/yashkhurana13/SplitWise) | Imports messy bank CSVs into a shared ledger, flags 13 kinds of anomaly and asks for approval instead of guessing. | React, Express, PostgreSQL, Prisma |
-| [Royal Barber](https://github.com/yashkhurana13/royal-barber) · [**live demo**](https://royalbarber.yashkhurana.dev) | Salon booking with 10-minute slot holds, OTP login, server-verified Razorpay payments and refunds, and an AI assistant. 441 tests. | Django, Razorpay, Gemini |
+| [Screenly](https://github.com/Yashkhurana13/ai-interviewer) | An AI voice interviewer for first-round engineering hiring. It plans from the resume and job description, asks follow-up questions live, and backs every score with quotes checked against the transcript. 80+ tests. | Python, LiveKit Agents, Next.js, PostgreSQL |
+| [Twiggy Genie](https://github.com/Yashkhurana13/twiggy-genie) · [**live demo**](https://twiggy-genie-five-theta.vercel.app) | Order food by chat or voice in English, Hindi or Hinglish. The AI suggests, code enforces diet, allergy and budget limits, and nothing is ordered without a clear yes. Any AI client can use its MCP server. | Next.js, TypeScript, MCP, Gemini |
 
-**Tools I use daily:** Python · TypeScript · Node.js · React / Next.js · Django · PostgreSQL · LLM agents & MCP · Docker · AWS
+**Tools I use daily:** Python · TypeScript · Node.js · React / Next.js · Django · PostgreSQL · LangChain / LangGraph · LLM agents & MCP · Docker · AWS
 
 📫 [yashkhurana.dev](https://yashkhurana.dev) · [LinkedIn](https://linkedin.com/in/yashkhurana13) · khuranay250@gmail.com
